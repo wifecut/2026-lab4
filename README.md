@@ -1,4 +1,4 @@
-
+Отчет по lab4
 SW1#show spanning-tree
 VLAN0001
   Spanning tree enabled protocol ieee
